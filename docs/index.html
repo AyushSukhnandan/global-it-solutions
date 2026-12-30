@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Global IT Solutions</title>
+    <meta
+      name="description"
+      content="Global IT Solutions: Microsoft 365, Azure, Copilot, Power Platform, Dynamics 365 and data security consulting."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="images/logo.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- shared graphics -->
+    <svg class="defs" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#53a2ff" />
+          <stop offset="1" stop-color="#1250e6" />
+        </linearGradient>
+        <linearGradient id="gGlassL" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#0b2a66" />
+          <stop offset=".55" stop-color="#1c64e6" />
+          <stop offset="1" stop-color="#7fb6ff" />
+        </linearGradient>
+        <linearGradient id="gGlassR" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#071a45" />
+          <stop offset="1" stop-color="#2b78ff" />
+        </linearGradient>
+        <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#08215a" />
+          <stop offset="1" stop-color="#2a6fe8" />
+        </linearGradient>
+        <radialGradient id="gGlobe" cx=".35" cy=".3" r=".9">
+          <stop offset="0" stop-color="#5eb0ff" />
+          <stop offset=".55" stop-color="#0f4fd6" />
+          <stop offset="1" stop-color="#061a54" />
+        </radialGradient>
+        <radialGradient id="gHalo" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#3d8bff" stop-opacity=".55" />
+          <stop offset="1" stop-color="#3d8bff" stop-opacity="0" />
+        </radialGradient>
+        <pattern
+          id="pGridL"
+          width="22"
+          height="30"
+          patternUnits="userSpaceOnUse"
+          patternTransform="skewY(-14)"
+        >
+          <path
+            d="M0 0H22M0 0V30"
+            stroke="#bcd8ff"
+            stroke-opacity=".38"
+            stroke-width="1"
+            fill="none"
+          />
+        </pattern>
+        <pattern
+          id="pGridR"
+          width="26"
+          height="30"
+          patternUnits="userSpaceOnUse"
+          patternTransform="skewY(10)"
+        >
+          <path
+            d="M0 0H26M0 0V30"
+            stroke="#9cc4ff"
+            stroke-opacity=".3"
+            stroke-width="1"
+            fill="none"
+          />
+        </pattern>
+        <radialGradient id="gA" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#3d8bff" stop-opacity=".85" />
+          <stop offset="1" stop-color="#3d8bff" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gB" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#22d3ee" stop-opacity=".55" />
+          <stop offset="1" stop-color="#22d3ee" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="gC" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#7c6bff" stop-opacity=".6" />
+          <stop offset="1" stop-color="#7c6bff" stop-opacity="0" />
+        </radialGradient>
+        <pattern
+          id="pDots"
+          width="26"
+          height="26"
+          patternUnits="userSpaceOnUse"
+        >
+          <circle cx="1.5" cy="1.5" r="1.2" fill="#bcd8ff" />
+        </pattern>
+        <linearGradient id="gFade" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#000" />
+          <stop offset=".5" stop-color="#555" />
+          <stop offset="1" stop-color="#fff" />
+        </linearGradient>
+        <mask id="mFade" maskContentUnits="objectBoundingBox">
+          <rect width="1" height="1" fill="url(#gFade)" />
+        </mask>
+      </defs>
+      <!-- icon sprites -->
+      <symbol id="i-cloud" viewBox="0 0 24 24">
+        <path
+          d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 9.2 4.4 4.4 0 0 0 7 18z"
+        />
+      </symbol>
+      <symbol id="i-upcloud" viewBox="0 0 24 24">
+        <path
+          d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 9.2 4.4 4.4 0 0 0 7 18z"
+        />
+        <path d="M12 15V9m-2.5 2.5L12 9l2.5 2.5" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 3l7 3v5.5c0 4.4-2.9 7.8-7 9.5-4.1-1.7-7-5.1-7-9.5V6z" />
+        <path d="M9 12l2 2 4-4" />
+      </symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24">
+        <rect x="6.5" y="6.5" width="11" height="11" rx="2" />
+        <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
+        <path
+          d="M9 3v3.5M15 3v3.5M9 17.5V21M15 17.5V21M3 9h3.5M3 15h3.5M17.5 9H21M17.5 15H21"
+        />
+      </symbol>
+      <symbol id="i-bars" viewBox="0 0 24 24">
+        <rect x="4" y="12" width="4" height="8" rx="1" />
+        <rect x="10" y="7" width="4" height="13" rx="1" />
+        <rect x="16" y="3" width="4" height="17" rx="1" />
+      </symbol>
+      <symbol id="i-headset" viewBox="0 0 24 24">
+        <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+        <rect x="3" y="13" width="4" height="6" rx="1.5" />
+        <rect x="17" y="13" width="4" height="6" rx="1.5" />
+        <path d="M19 19c0 1.5-1.5 2-4 2" />
+      </symbol>
+      <symbol id="i-win" viewBox="0 0 24 24">
+        <rect x="4" y="4" width="7" height="7" rx="1" />
+        <rect x="13" y="4" width="7" height="7" rx="1" />
+        <rect x="4" y="13" width="7" height="7" rx="1" />
+        <rect x="13" y="13" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="i-azure" viewBox="0 0 24 24">
+        <path d="M3 20L10 4h4l7 16h-4.2l-1.8-4.6H9.4L8 20z" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="M12 3l9 5-9 5-9-5z" />
+        <path d="M3 13l9 5 9-5" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z" />
+      </symbol>
+      <symbol id="i-flow" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="7" height="6" rx="1.5" />
+        <rect x="14" y="14" width="7" height="6" rx="1.5" />
+        <path d="M10 7h4a3 3 0 0 1 3 3v4" />
+        <path d="M15 12l2 2 2-2" />
+      </symbol>
+      <symbol id="i-bot" viewBox="0 0 24 24">
+        <rect x="4" y="8" width="16" height="11" rx="3" />
+        <path d="M12 8V4.5M9 4.5h6" />
+        <circle cx="9" cy="13.5" r="1.2" />
+        <circle cx="15" cy="13.5" r="1.2" />
+        <path d="M2 13v2M22 13v2" />
+      </symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="13" rx="2" />
+        <path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M3 13h18" />
+      </symbol>
+      <symbol id="i-net" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="2.4" />
+        <circle cx="5" cy="19" r="2.4" />
+        <circle cx="19" cy="19" r="2.4" />
+        <path d="M11 7.2L6 16.9M13 7.2l5 9.7M7.4 19h9.2" />
+      </symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24">
+        <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" />
+        <path d="M4 7.5l8 4.5 8-4.5M12 12v9" />
+      </symbol>
+      <symbol id="i-bldg" viewBox="0 0 24 24">
+        <path
+          d="M5 21V4.5A1.5 1.5 0 0 1 6.5 3h7A1.5 1.5 0 0 1 15 4.5V21M15 10h3.5A1.5 1.5 0 0 1 20 11.5V21M3 21h18"
+        />
+        <path d="M8.5 7h3M8.5 11h3M8.5 15h3" />
+      </symbol>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3 11l9-7.5 9 7.5" />
+        <path d="M5.5 9.5V20h13V9.5" />
+        <path d="M10 20v-5h4v5" />
+      </symbol>
+      <symbol id="i-stage" viewBox="0 0 24 24">
+        <path d="M4 4h16v5a8 8 0 0 1-16 0z" />
+        <path d="M9 10.2c.6.7 1.8.7 2.4 0M13 10.2c.6.7 1.8.7 2.4 0" />
+        <path d="M8 20h8" />
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path
+          d="M12 20s-7.5-4.5-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.5-7.5 10-7.5 10z"
+        />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M5 12.5l4.5 4.5L19 7.5" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3.5 7l8.5 6 8.5-6" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"
+        />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path
+          d="M12 21s-6.5-5.7-6.5-11a6.5 6.5 0 0 1 13 0c0 5.3-6.5 11-6.5 11z"
+        />
+        <circle cx="12" cy="10" r="2.3" />
+      </symbol>
+      <symbol id="logo" viewBox="0 0 60 52">
+        <ellipse
+          cx="30"
+          cy="27"
+          rx="27"
+          ry="12"
+          transform="rotate(-24 30 27)"
+          fill="none"
+          stroke="url(#gBlue)"
+          stroke-width="2.4"
+          opacity=".9"
+        />
+        <text
+          x="30"
+          y="40"
+          text-anchor="middle"
+          font-family="Inter,Arial,sans-serif"
+          font-weight="800"
+          font-size="40"
+          fill="url(#gBlue)"
+        >
+          G
+        </text>
+      </symbol>
+    </svg>
+
+    <header class="site-head">
+      <div class="wrap head-in">
+        <a class="brand" href="#home" aria-label="Home">
+          <img
+            src="images/logo.jpg"
+            alt="Global IT Solutions logo"
+            width="190"
+            height="52"
+            class="brand-logo"
+          />
+        </a>
+        <nav class="nav" aria-label="Main">
+          <span class="nav-line" aria-hidden="true"></span>
+          <a href="#home" data-r="home">Home</a>
+          <a href="#services" data-r="services">Services</a>
+          <a href="#about" data-r="about">About</a>
+          <a href="#contact" data-r="contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section class="view" id="v-home" aria-label="Home">
+        <div class="hero">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">Innovate · Automate · Transform</div>
+            <h1>GLOBAL <em>IT SOLUTIONS</em></h1>
+            <p class="lead">
+              Your trusted partner in modern IT. We deliver innovative
+              technology solutions to help your business grow, scale and stay
+              ahead.
+            </p>
+            <div class="cta">
+              <a class="btn btn-p" href="#services"
+                >Explore Our Services
+                <svg class="ic"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V40C240 0 520 0 760 30c260 32 480 30 680-8v50z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+
+        <div class="strip">
+          <div class="wrap"><ul id="quick"></ul></div>
+        </div>
+
+        <div class="band">
+          <div class="wrap split">
+            <div>
+              <div class="label">Who we are</div>
+              <h2 class="t">Building a Smarter, More Connected Future</h2>
+              <p class="body">
+                <strong>GLOBAL IT SOLUTIONS</strong> is a leading IT consulting
+                and technology solutions provider. We help businesses embrace
+                digital transformation with cutting-edge solutions and unmatched
+                support.
+              </p>
+              <a class="btn btn-p btn-s" href="#about"
+                >Learn More <svg class="ic"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+            <div class="art" data-globe></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="view" id="v-services" aria-label="Services">
+        <div class="hero short">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">Our services</div>
+            <h1>Comprehensive <em>IT Solutions</em></h1>
+            <p class="lead">
+              End-to-end technology solutions designed to optimize performance,
+              enhance security and drive growth.
+            </p>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V50C300 20 640 14 980 34c200 12 340 10 460-6v44z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+        <div class="services-band">
+          <div class="wrap">
+            <div class="grid" id="svc"></div>
+            <div style="height: 28px"></div>
+            <div class="cta-panel">
+              <div class="racks" data-racks></div>
+              <div class="cta-in">
+                <div class="label" style="color: #7fb4ff">
+                  Ready to transform?
+                </div>
+                <h2>Let's Build a Smarter IT Strategy Together</h2>
+                <p>Get in touch with our team today for a tailored solution.</p>
+                <a
+                  class="btn btn-p btn-s"
+                  href="#contact"
+                  style="margin-top: 20px"
+                  >Contact Us <svg class="ic"><use href="#i-arrow" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="view" id="v-about" aria-label="About">
+        <div class="hero short">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">About us</div>
+            <h1>Innovative IT Solutions <em>for a Digital World</em></h1>
+            <p class="lead">
+              GLOBAL IT SOLUTIONS is committed to delivering innovative,
+              reliable and scalable IT solutions that empower businesses to
+              achieve more.
+            </p>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V56C320 18 700 16 1010 38c180 12 310 8 430-8v42z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+
+        <div class="band approach">
+          <div class="wrap split">
+            <div>
+              <div class="label">Our approach</div>
+              <h2 class="t">Technology. Expertise. Results.</h2>
+              <p class="body">
+                We combine deep industry knowledge with cutting-edge technology
+                to deliver solutions that drive real business impact. Our team
+                is dedicated to providing exceptional service, reliable support
+                and measurable results.
+              </p>
+              <ul class="checks">
+                <li>
+                  <i
+                    ><svg class="ic"><use href="#i-check" /></svg></i
+                  >Client-Focused Solutions
+                </li>
+                <li>
+                  <i
+                    ><svg class="ic"><use href="#i-check" /></svg></i
+                  >Expert Team
+                </li>
+                <li>
+                  <i
+                    ><svg class="ic"><use href="#i-check" /></svg></i
+                  >Innovation Driven
+                </li>
+                <li>
+                  <i
+                    ><svg class="ic"><use href="#i-check" /></svg></i
+                  >Long-Term Partnership
+                </li>
+              </ul>
+            </div>
+            <div class="art" data-boardroom></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="v-contact" aria-label="Contact">
+        <div class="hero short">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">Contact</div>
+            <h1>Get in <em>Touch</em></h1>
+            <p class="lead">
+              Have a question or need a custom solution? Send us a message and
+              we will get back to you.
+            </p>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V56C320 18 700 16 1010 38c180 12 310 8 430-8v42z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+        <div class="contact-wrap">
+          <div class="contact page-top" id="contact-section">
+            <div class="wrap split" style="align-items: start">
+              <div class="contact-aside">
+                <div class="label">Direct channels</div>
+                <h2>Contact us</h2>
+                <p class="sub">
+                  Email us or use the form and we'll reply as soon as we can.
+                </p>
+                <ul class="cinfo">
+                  <li>
+                    <svg class="ic"><use href="#i-mail" /></svg
+                    ><span
+                      ><a href="mailto:info@globalitsolutions.tech"
+                        >info@globalitsolutions.tech</a
+                      ></span
+                    >
+                  </li>
+                  <li>
+                    <svg class="ic"><use href="#i-shield" /></svg
+                    ><span
+                      >POPIA-aligned enquiry handling &amp; confidential scope
+                      reviews</span
+                    >
+                  </li>
+                  <li>
+                    <svg class="ic"><use href="#i-chip" /></svg
+                    ><span
+                      >Microsoft 365, Azure, Copilot, Power Platform &amp;
+                      Dynamics 365</span
+                    >
+                  </li>
+                </ul>
+                <div class="contact-visual" data-contact-photo></div>
+              </div>
+              <form class="fm" id="contactForm" novalidate>
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="c7d055e5-9ebb-4dc8-a17c-f21a71773a42"
+                />
+                <input
+                  type="hidden"
+                  name="subject"
+                  value="New Enquiry — Global IT Solutions"
+                />
+                <input
+                  type="hidden"
+                  name="from_name"
+                  value="Global IT Solutions Website"
+                />
+                <div>
+                  <label for="f-name">Name</label
+                  ><input
+                    id="f-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Your name"
+                  />
+                </div>
+                <div>
+                  <label for="f-email">Email</label
+                  ><input
+                    id="f-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@company.com"
+                  />
+                </div>
+                <div>
+                  <label for="f-msg">Your message</label
+                  ><textarea
+                    id="f-msg"
+                    name="message"
+                    placeholder="Tell us what you need"
+                  ></textarea>
+                </div>
+                <button class="btn btn-p" type="submit">
+                  Send Message <svg class="ic"><use href="#i-arrow" /></svg>
+                </button>
+                <div class="note" id="formNote" role="status"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="v-privacy" aria-label="Legal">
+        <div class="hero short">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">Legal</div>
+            <h1>Privacy <em>Policy</em></h1>
+            <p class="lead">
+              How we collect, use and protect your personal information.
+            </p>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V56C320 18 700 16 1010 38c180 12 310 8 430-8v42z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+        <div class="legal">
+          <div class="wrap">
+            <p class="upd">Last updated: 11 December 2026</p>
+            <p>
+              Global IT Solutions ("we", "us", "our") respects your privacy.
+              This policy explains what personal information we collect through
+              this website, how we use it and the choices you have. We process
+              personal information in line with applicable data protection law,
+              including South Africa's Protection of Personal Information Act
+              (POPIA).
+            </p>
+            <h2>1. Information we collect</h2>
+            <p>
+              We only collect information you choose to give us, for example
+              your name, email address and the contents of your message when you
+              contact us or email info@globalitsolutions.tech. We may also
+              receive basic technical data (such as browser type and pages
+              visited) from our hosting provider's standard server logs.
+            </p>
+            <h2>2. How we use your information</h2>
+            <ul>
+              <li>
+                To respond to your enquiries and provide quotes or services you
+                ask about.
+              </li>
+              <li>To manage our business relationship with you.</li>
+              <li>To keep our website secure and working properly.</li>
+              <li>To meet legal and regulatory obligations.</li>
+            </ul>
+            <p>We do not sell your personal information.</p>
+            <h2>3. Sharing your information</h2>
+            <p>
+              We only share personal information with service providers who help
+              us run our business (such as email, hosting and form-handling
+              services), and only as needed for those purposes. We may also
+              disclose information where the law requires it.
+            </p>
+            <h2>4. Cookies</h2>
+            <p>
+              This website does not set tracking or advertising cookies. Fonts
+              are loaded from Google Fonts, which may receive your IP address
+              when the page loads.
+            </p>
+            <h2>5. Retention and security</h2>
+            <p>
+              We keep personal information only as long as needed for the
+              purposes above or as required by law, and we use reasonable
+              technical and organisational measures to protect it.
+            </p>
+            <h2>6. Your rights</h2>
+            <p>
+              You may ask us to access, correct or delete your personal
+              information, object to its processing, or withdraw consent at any
+              time. You also have the right to complain to the Information
+              Regulator (South Africa) if you believe your information has been
+              mishandled.
+            </p>
+            <h2>7. Changes to this policy</h2>
+            <p>
+              We may update this policy from time to time. The date above shows
+              when it was last changed.
+            </p>
+            <h2>8. Contact</h2>
+            <p>
+              Questions about this policy or your information:
+              <a href="mailto:info@globalitsolutions.tech"
+                >info@globalitsolutions.tech</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="v-terms" aria-label="Legal">
+        <div class="hero short">
+          <svg
+            class="bld"
+            data-bld
+            viewBox="0 0 1440 640"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          ></svg>
+          <div class="wrap hero-in">
+            <div class="eyebrow">Legal</div>
+            <h1>Terms of <em>Service</em></h1>
+            <p class="lead">
+              The rules for using the Global IT Solutions website.
+            </p>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 72"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 72V56C320 18 700 16 1010 38c180 12 310 8 430-8v42z"
+              fill="#f4f8ff"
+            />
+          </svg>
+        </div>
+        <div class="legal">
+          <div class="wrap">
+            <p class="upd">Last updated: 11 December 2026</p>
+            <p>
+              These terms govern your use of the Global IT Solutions website. By
+              using the site you agree to them. If you do not agree, please do
+              not use the site.
+            </p>
+            <h2>1. About this website</h2>
+            <p>
+              This website provides general information about our IT consulting
+              and technology services. It does not by itself create a contract
+              for services. Any engagement is governed by a separate written
+              agreement or statement of work.
+            </p>
+            <h2>2. Acceptable use</h2>
+            <ul>
+              <li>
+                Do not misuse the site, attempt to gain unauthorised access, or
+                interfere with its operation.
+              </li>
+              <li>
+                Do not submit unlawful, harmful or misleading content through
+                our contact form.
+              </li>
+              <li>
+                Do not copy or reuse our content for commercial purposes without
+                our written permission.
+              </li>
+            </ul>
+            <h2>3. Intellectual property</h2>
+            <p>
+              The content, design, logo and branding on this site belong to
+              Global IT Solutions or its licensors. Microsoft, Azure, Copilot,
+              Power Platform, Dynamics 365 and other third-party names are
+              trademarks of their respective owners and are used only to
+              describe the services we provide.
+            </p>
+            <h2>4. No warranty</h2>
+            <p>
+              We aim to keep the information on this site accurate and up to
+              date, but we provide it "as is" without warranties of any kind.
+              Information on the site is general in nature and is not
+              professional advice for your specific situation.
+            </p>
+            <h2>5. Limitation of liability</h2>
+            <p>
+              To the fullest extent permitted by law, Global IT Solutions is not
+              liable for any loss or damage arising from your use of, or
+              inability to use, this website or from reliance on its content.
+            </p>
+            <h2>6. Third-party links</h2>
+            <p>
+              The site may link to third-party websites. We do not control them
+              and are not responsible for their content or practices.
+            </p>
+            <h2>7. Privacy</h2>
+            <p>
+              How we handle personal information is described in our
+              <a href="#privacy">Privacy Policy</a>.
+            </p>
+            <h2>8. Changes and governing law</h2>
+            <p>
+              We may update these terms at any time; the date above shows the
+              latest version. These terms are governed by the laws of the
+              Republic of South Africa.
+            </p>
+            <h2>9. Contact</h2>
+            <p>
+              Questions about these terms:
+              <a href="mailto:info@globalitsolutions.tech"
+                >info@globalitsolutions.tech</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <svg
+        class="foot-wave"
+        viewBox="0 0 1440 72"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 72V44C260 4 560 2 820 30c240 26 430 24 620-14v56z"
+          fill="#07183c"
+        />
+      </svg>
+      <div class="foot-main">
+        <div class="wrap foot-in">
+          <div class="foot-brand">
+            <a class="brand" href="#home" aria-label="Home">
+              <img
+                src="images/logo.jpg"
+                alt="Global IT Solutions logo"
+                width="67"
+                height="52"
+                class="brand-logo"
+              />
+            </a>
+          </div>
+          <div>
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Core Practices</h4>
+            <ul>
+              <li><a href="#services">Microsoft 365 &amp; Copilot</a></li>
+              <li><a href="#services">Azure Cloud &amp; Fabric</a></li>
+              <li><a href="#services">Power Platform &amp; Dynamics</a></li>
+              <li><a href="#services">Security &amp; Governance</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul class="foot-meta">
+              <li>
+                <a href="mailto:info@globalitsolutions.tech"
+                  >info@globalitsolutions.tech</a
+                >
+              </li>
+              <li>POPIA-aligned data handling</li>
+              <li>Tailored consulting &amp; support</li>
+            </ul>
+          </div>
+        </div>
+        <div class="wrap foot-base">
+          <span>© 2026 GLOBAL IT SOLUTIONS. All rights reserved.</span>
+          <nav>
+            <a href="#privacy">Privacy Policy</a
+            ><a href="#terms">Terms of Service</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
